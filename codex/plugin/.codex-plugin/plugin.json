@@ -19,7 +19,7 @@
     "talents",
     "mcp"
   ],
-  "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+  "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
   "description": "Grace project talents through native OAuth and local repository context.",
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",

@@ -35,6 +35,29 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "matcher": "^grace-grace_record_validation$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$PLUGIN_ROOT/bin/grace-context\" copilot RecordValidation",
+            "powershell": "& \"$env:PLUGIN_ROOT/bin/grace-context.exe\" copilot RecordValidation; exit $LASTEXITCODE",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$PLUGIN_ROOT/bin/grace-context\" copilot ReviewerResponse",
+            "powershell": "& \"$env:PLUGIN_ROOT/bin/grace-context.exe\" copilot ReviewerResponse; exit $LASTEXITCODE",
+            "timeout": 10
+          }
+        ]
       }
     ]
   }

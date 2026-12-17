@@ -8,6 +8,7 @@ by the calling harness, never extracted from the untrusted response.
 """
 
 import argparse
+import base64
 import difflib
 from contextlib import contextmanager
 import hashlib
@@ -19,6 +20,7 @@ import stat
 import subprocess
 import sys
 import uuid
+import zlib
 
 
 VERSION = "grace-audit-packet-v2"
@@ -417,6 +419,75 @@ def header_paths(line):
     return candidates[0]
 
 
+def git_literal(lines, size):
+    """Decode a Git literal with a bounded zlib output and exact line framing."""
+    compressed = bytearray()
+    for line in lines:
+        require(re.fullmatch(r"[A-Za-z][!-~]+\n", line), "binary", "Malformed binary patch line.")
+        length = ord(line[0]) - (ord("A") - 1 if line[0].isupper() else ord("a") - 27)
+        require(len(line) == 2 + 5 * ((length + 3) // 4), "binary", "Invalid base85 line length.")
+        try:
+            compressed.extend(base64.b85decode(line[1:-1])[:length])
+        except ValueError:
+            raise Refusal("binary", "Invalid Git base85 data.") from None
+    decoder = zlib.decompressobj()
+    try:
+        data = decoder.decompress(compressed, size + 1)
+    except zlib.error:
+        raise Refusal("binary", "Malformed compressed Git literal.") from None
+    require(len(data) == size and decoder.eof and not decoder.unused_data,
+            "binary", "Git literal does not match its declared size.")
+    return data
+
+
+def check_png_chunks(data):
+    require(data.startswith(b"\x89PNG\r\n\x1a\n"), "binary", "Invalid PNG signature.")
+    view = memoryview(data)
+    offset = 8
+    has_image_data = False
+    while offset + 12 <= len(data):
+        size = int.from_bytes(view[offset:offset + 4], "big")
+        kind = data[offset + 4:offset + 8]
+        end = offset + 8 + size
+        require(end + 4 <= len(data), "binary", "Incomplete PNG chunk.")
+        require(zlib.crc32(view[offset + 4:end]) == int.from_bytes(view[end:end + 4], "big"),
+                "binary", "Invalid PNG chunk checksum.")
+        if offset == 8 or kind == b"IHDR":
+            require(offset == 8 and kind == b"IHDR" and size == 13, "binary", "Invalid PNG header.")
+            width = int.from_bytes(view[offset + 8:offset + 12], "big")
+            height = int.from_bytes(view[offset + 12:offset + 16], "big")
+            require(0 < width < 2**31 and 0 < height < 2**31, "binary", "Invalid PNG dimensions.")
+        if kind == b"IDAT" and size:
+            has_image_data = True
+        offset = end + 4
+        if kind == b"IEND":
+            require(size == 0 and offset == len(data) and has_image_data, "binary", "Invalid PNG end.")
+            return
+    raise Refusal("binary", "Missing PNG end.")
+
+
+def added_png_entry(block, source, destination):
+    # Preserve the complete Git section as one header entry. Existing fragment
+    # packets can split it losslessly. The reviewer inspects the image at HEAD.
+    require(source == destination and destination.lower().endswith(".png") and
+            len(block) >= 10 and block[1] == "new file mode 100644\n" and block[3] == "GIT binary patch\n",
+            "binary", "Only added regular PNG literals are supported.")
+    index = re.fullmatch(r"index (0{40}|0{64})\.\.([0-9a-f]+)\n", block[2])
+    literal = re.fullmatch(r"literal ([1-9][0-9]{0,8})\n", block[4])
+    require(index and len(index[1]) == len(index[2]) and literal and int(literal[1]) <= ARTIFACT_LIMIT,
+            "binary", "Invalid PNG literal header.")
+    require(block.count("\n") == 2 and block[-1] == "\n", "binary", "Incomplete PNG literal patch.")
+    end = block.index("\n")
+    require(end + 3 < len(block) and block[end + 1] == "literal 0\n", "binary", "Invalid reverse literal.")
+    git_literal(block[end + 2:-1], 0)
+    data = git_literal(block[5:end], int(literal[1]))
+    require(blob_hash(data, index[2]) == index[2], "binary", "PNG bytes do not match the Git blob.")
+    check_png_chunks(data)
+    entry = {"entryId": "", "file": destination, "kind": "header", "content": "".join(block)}
+    entry["entryId"] = entry_id(entry)
+    return entry
+
+
 def manifest_entries(data):
     try:
         text = data.decode("utf-8", "strict")
@@ -436,6 +507,9 @@ def manifest_entries(data):
     entries = []
     for block in blocks:
         source, destination = header_paths(block[0])
+        if "GIT binary patch\n" in block:
+            entries.append(added_png_entry(block, source, destination))
+            continue
         chunks = [[]]
         for line in block:
             if line.startswith("@@ "):

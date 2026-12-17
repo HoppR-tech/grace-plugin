@@ -3,12 +3,12 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-27T13:14:09.284Z",
+    "timestamp": "2026-12-17T19:41:06.676Z",
     "component": {
       "type": "application",
       "bom-ref": "grace-context",
       "name": "grace-context",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd"
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171"
     }
   },
   "components": [
@@ -16,8 +16,8 @@
       "type": "library",
       "bom-ref": "golang-stdlib",
       "name": "stdlib",
-      "version": "1.27.4",
-      "purl": "pkg:golang/stdlib@1.27.4",
+      "version": "1.27.5",
+      "purl": "pkg:golang/stdlib@1.27.5",
       "licenses": [
         {
           "license": {
@@ -30,11 +30,11 @@
       "type": "application",
       "bom-ref": "grace-context-darwin-arm64",
       "name": "grace-context-darwin-arm64",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "388c934d6d2a6d99a68126626c4c4d604586ce23bbc467bc87e1d8d9d7723081"
+          "content": "7272a7f4736365ebc8c4fc740dff7635c4c18e13a2a260895cca34b7d373ce7a"
         }
       ],
       "properties": [
@@ -48,11 +48,11 @@
       "type": "application",
       "bom-ref": "grace-context-darwin-x64",
       "name": "grace-context-darwin-x64",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7efe630656f1c59efb7b324214b3ea0f6ce1eab18248126aa8589c5418b36862"
+          "content": "acf334f329cad9d2fa7b513d98611e8396b050d28c279f79eda5797106ba6520"
         }
       ],
       "properties": [
@@ -66,11 +66,11 @@
       "type": "application",
       "bom-ref": "grace-context-linux-x64",
       "name": "grace-context-linux-x64",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "96391c8a15bb25db2efdbe07253f6c635986fc235b1ece3892cdde7c1d9e8903"
+          "content": "66798721b1e0e522dcdea313e90c2f2ae71d01b17a72d3c1837c2594184ead92"
         }
       ],
       "properties": [
@@ -84,11 +84,11 @@
       "type": "application",
       "bom-ref": "grace-context-linux-arm64",
       "name": "grace-context-linux-arm64",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "256a58999a6141bde077193b09db0d8839b2bd7d4d2caa1c210ef90b34a141a3"
+          "content": "3d4eebd7a7296ad5b15e30da4860e190fbc3b7e6b3672fa9bd430bfe3dca06b0"
         }
       ],
       "properties": [
@@ -102,11 +102,11 @@
       "type": "application",
       "bom-ref": "grace-context-win32-x64",
       "name": "grace-context.exe",
-      "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
+      "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "226c2397db84e66ce7386577cc254c83e56b390c5652d8b2ca8d82042c8ac7ea"
+          "content": "dfcb33c43aae3cda286d9d43cd6bf314bad1883cd6266deaa5c049a7f5baa80f"
         }
       ],
       "properties": [
@@ -133,7 +133,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -154,7 +154,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -165,7 +165,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97"
+          "content": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa"
         }
       ],
       "properties": [
@@ -175,7 +175,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -196,7 +196,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -207,7 +207,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173"
+          "content": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f"
         }
       ],
       "properties": [
@@ -217,7 +217,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -238,7 +238,28 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b"
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "grace-kit-codex-codex-profiles.json",
+      "name": "codex/plugin/codex-profiles.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "61def49231daefcf02a41686f9bc02acc31c1983686f37107fcb480509127fe6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "grace:kit-source",
+          "value": "https://grace.hoppr.tech/api/installation-kit?locale=en&harness=codex"
+        },
+        {
+          "name": "grace:kit-bundle",
+          "value": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933"
         }
       ]
     },
@@ -259,7 +280,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -280,7 +301,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -301,7 +322,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -322,7 +343,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -343,7 +364,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -354,7 +375,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97"
+          "content": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa"
         }
       ],
       "properties": [
@@ -364,7 +385,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -385,7 +406,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -396,7 +417,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173"
+          "content": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f"
         }
       ],
       "properties": [
@@ -406,7 +427,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -427,7 +448,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1"
+          "value": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030"
         }
       ]
     },
@@ -448,7 +469,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     },
@@ -469,7 +490,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     },
@@ -490,7 +511,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     },
@@ -501,7 +522,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97"
+          "content": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa"
         }
       ],
       "properties": [
@@ -511,7 +532,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     },
@@ -532,7 +553,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     },
@@ -543,7 +564,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173"
+          "content": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f"
         }
       ],
       "properties": [
@@ -553,7 +574,7 @@
         },
         {
           "name": "grace:kit-bundle",
-          "value": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58"
+          "value": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f"
         }
       ]
     }

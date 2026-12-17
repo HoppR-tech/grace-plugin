@@ -1,8 +1,8 @@
 # Third-party notices
 
-The Grace plugin executables are built with Go 1.27.4 and contain parts of the Go standard library and runtime. They use no other third-party code. The Go licence below applies to those parts, not to Grace.
+The Grace plugin executables are built with Go 1.27.5 and contain parts of the Go standard library and runtime. They use no other third-party code. The Go licence below applies to those parts, not to Grace.
 
-- Source: <https://go.googlesource.com/go/+/refs/tags/go1.27.4>
+- Source: <https://go.googlesource.com/go/+/refs/tags/go1.27.5>
 
 ## Go licence (BSD-3-Clause)
 

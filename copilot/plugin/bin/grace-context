@@ -9,6 +9,6 @@ case "$(uname -s 2>/dev/null)-$(uname -m 2>/dev/null)" in
 esac
 binary="$(dirname -- "$0")/grace-context-$target"
 if [ -n "$target" ] && [ -x "$binary" ]; then exec "$binary" "$@"; fi
-[ "$2" = UserPromptSubmit ] && exit 0
+case "$2" in UserPromptSubmit|ReviewerResponse) exit 0 ;; esac
 echo "Local context unavailable." >&2
 exit 2

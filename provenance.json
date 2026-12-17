@@ -2,9 +2,9 @@
   "kind": "github-actions-build-provenance",
   "schemaVersion": 2,
   "localOnly": false,
-  "version": "5.9.0-preview.46004950975.1.g786f291fe9d9.s74a5e6463e4ac5cd",
-  "baseVersion": "5.9.0",
-  "builtAt": "2026-11-27T13:14:09.284Z",
+  "version": "5.12.0-preview.50140474175.1.gf5a5602b49f9.s04c988a88f97a171",
+  "baseVersion": "5.12.0",
+  "builtAt": "2026-12-17T19:41:06.676Z",
   "targets": [
     "darwin-arm64",
     "darwin-x64",
@@ -22,7 +22,7 @@
       "url": "https://grace.hoppr.tech/api/installation-kit?locale=en&harness=codex",
       "harness": "codex",
       "locale": "en",
-      "bundleDigest": "1a641523a9c1662156ee08dcdb7fc25bfb50be19ee48c3cad23c4bd64937fc8b",
+      "bundleDigest": "ca29ffbb15eaf74f5852de8336901b3a5d1b1472b44b74115946d1753d44e933",
       "files": [
         {
           "path": "skills/grace-discover-codebase/SKILL.md",
@@ -39,8 +39,8 @@
         {
           "path": "skills/grace-review/scripts/review-client.py",
           "source": ".agents/skills/grace-review/scripts/review-client.py",
-          "sha256": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97",
-          "bytes": 123771
+          "sha256": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa",
+          "bytes": 127576
         },
         {
           "path": "skills/grace-review/SKILL.md",
@@ -51,14 +51,20 @@
         {
           "path": "skills/grace-update/SKILL.md",
           "source": ".agents/skills/grace-update/SKILL.md",
-          "sha256": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173",
-          "bytes": 18598
+          "sha256": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f",
+          "bytes": 19119
         },
         {
           "path": "instructions.md",
           "source": "AGENTS.md",
           "sha256": "8c0456696cc7323f8ba35eaec14e19aada8830eacdccaf154302d2710c5b9bc0",
           "bytes": 3740
+        },
+        {
+          "path": "codex-profiles.json",
+          "source": ".codex/agents/grace-review-low.toml, .codex/agents/grace-review-medium.toml, .codex/agents/grace-review-high.toml",
+          "sha256": "61def49231daefcf02a41686f9bc02acc31c1983686f37107fcb480509127fe6",
+          "bytes": 9565
         }
       ]
     },
@@ -66,7 +72,7 @@
       "url": "https://grace.hoppr.tech/api/installation-kit?locale=en&harness=claude",
       "harness": "claude",
       "locale": "en",
-      "bundleDigest": "69ea2a41cd126ad6363de7537b92950ec2a68e348aa3bae387191573442b9dc1",
+      "bundleDigest": "90b8acae905cc14605b904faff514dcfae5dc3afb82c7259f543186e87cbd030",
       "files": [
         {
           "path": "agents/grace-review-high.md",
@@ -101,8 +107,8 @@
         {
           "path": "skills/grace-review/scripts/review-client.py",
           "source": ".claude/skills/grace-review/scripts/review-client.py",
-          "sha256": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97",
-          "bytes": 123771
+          "sha256": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa",
+          "bytes": 127576
         },
         {
           "path": "skills/grace-review/SKILL.md",
@@ -113,8 +119,8 @@
         {
           "path": "skills/grace-update/SKILL.md",
           "source": ".claude/skills/grace-update/SKILL.md",
-          "sha256": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173",
-          "bytes": 18598
+          "sha256": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f",
+          "bytes": 19119
         },
         {
           "path": "instructions.md",
@@ -128,7 +134,7 @@
       "url": "https://grace.hoppr.tech/api/installation-kit?locale=en&harness=copilot-cli",
       "harness": "copilot-cli",
       "locale": "en",
-      "bundleDigest": "3d11f568561444656988d26eaf14793e90319113158a356edbdb9384ff03dc58",
+      "bundleDigest": "c26561d4d0e46486f2537f67d2897e80dc5a9739ad6e21c9fd9592cbeddbb30f",
       "files": [
         {
           "path": "instructions.md",
@@ -151,8 +157,8 @@
         {
           "path": "skills/grace-review/scripts/review-client.py",
           "source": ".github/skills/grace-review/scripts/review-client.py",
-          "sha256": "4c1f3b00fd2e5b9da2073574facea01406346ee1fd575e77d07f9194d5242d97",
-          "bytes": 123771
+          "sha256": "ce13242e84f03a9bc04d2a698c5eca89cfdf5c03eed6b09306c8bfc070b53caa",
+          "bytes": 127576
         },
         {
           "path": "skills/grace-review/SKILL.md",
@@ -163,8 +169,8 @@
         {
           "path": "skills/grace-update/SKILL.md",
           "source": ".github/skills/grace-update/SKILL.md",
-          "sha256": "94413b7ab8a7f821d1d99024bd62b76a8296d1e8a86e57ec06ede84933327173",
-          "bytes": 18598
+          "sha256": "271a4e7e3f817aab06962d0531b3de515a04709f87e678bc56f3a41d76c6119f",
+          "bytes": 19119
         }
       ]
     }
@@ -172,9 +178,9 @@
   "source": {
     "repository": "HoppR-tech/grace-platform",
     "ref": "refs/heads/main",
-    "commit": "786f291fe9d9fe0da7c94ac0bed7c03ce94cbfac",
+    "commit": "f5a5602b49f9268713de1372c3d888329f72be70",
     "dirty": false,
-    "digest": "sha256:74a5e6463e4ac5cdf58bb57d882952471d01853a2f4e68fe6a495965821c0c9b",
+    "digest": "sha256:04c988a88f97a171aa5d35b34afd337811a9ef01a1d53c868b83e386d0b8912e",
     "inputs": [
       {
         "path": "grace-context/contract_test.go",
@@ -188,8 +194,8 @@
       },
       {
         "path": "grace-context/detector.go",
-        "sha256": "6a2e733a434c4f4736ac17e8ae819d03ffcc9396ad717dd4691a3b360af4f50f",
-        "bytes": 5597
+        "sha256": "62b1d3793415abe09fd56ae2bd212fff129ffb3e1b4b329414951fe2673f233c",
+        "bytes": 5867
       },
       {
         "path": "grace-context/go.mod",
@@ -207,9 +213,39 @@
         "bytes": 4508
       },
       {
+        "path": "grace-context/kit_test.go",
+        "sha256": "06b938ec3bae789c575b903083734e8d88fc19ccd7ce2e27c34a48d7659b0f27",
+        "bytes": 6520
+      },
+      {
+        "path": "grace-context/kit.go",
+        "sha256": "fab90488776e8fa979fd9a420cf63d9b15a7d94a5c01f325be01855fe4af4217",
+        "bytes": 10993
+      },
+      {
         "path": "grace-context/main.go",
-        "sha256": "3b31ffb110edb135879db49430890f36dc0dac28d9482a8df1584c7fe414ed57",
-        "bytes": 2721
+        "sha256": "234a61df49127d2f0bc07d9c592c41473950a67cf7c71adbdb6e0d5a37890b66",
+        "bytes": 4595
+      },
+      {
+        "path": "grace-context/open_darwin.go",
+        "sha256": "37da80568c89bb76a3831fe6227a6c6fcca231898c765756d3cdf62494f42b88",
+        "bytes": 819
+      },
+      {
+        "path": "grace-context/open_linux.go",
+        "sha256": "bf0a572b4467bac9aff93558cc928d376fa8ac373ae91bba3acf5747551325cc",
+        "bytes": 1419
+      },
+      {
+        "path": "grace-context/open_unix.go",
+        "sha256": "7d149522612948af2ced78faeab46a073ae2a9a4ee830388b57e09f53de343a8",
+        "bytes": 1051
+      },
+      {
+        "path": "grace-context/open_windows.go",
+        "sha256": "50dc5043ee1640cc1e1d8e44ded17bbf952df74c88e8f54ec9375751b398a1fb",
+        "bytes": 3677
       },
       {
         "path": "grace-context/prompt.go",
@@ -217,9 +253,29 @@
         "bytes": 4887
       },
       {
+        "path": "grace-context/record_test.go",
+        "sha256": "bc2baae1f9ac26f663317a811c6dc73907d4db4b119331f35cdf2c7f17bf469f",
+        "bytes": 18371
+      },
+      {
+        "path": "grace-context/record.go",
+        "sha256": "eecad6a585df83c329d9a98244a65e17c3ae3e8ae4e978ef077da75d10ce622b",
+        "bytes": 11222
+      },
+      {
+        "path": "grace-context/response_test.go",
+        "sha256": "86febb18ad03f706022e66d1a4bacba3888dc220a283593d47e015c3b8f4e41e",
+        "bytes": 19480
+      },
+      {
+        "path": "grace-context/response.go",
+        "sha256": "499ce2786401a33593691a9c9def32c167b2dbf26310406f76f5510a64d17aaf",
+        "bytes": 8314
+      },
+      {
         "path": "grace-context/session.go",
-        "sha256": "70b68a873a629c95c279c5caadccc6555eb740cf4cc605d91280a47034b54ba1",
-        "bytes": 1267
+        "sha256": "27d19e4697560cafb9d8143614816c654207cec61ad118e092911d80112bb24f",
+        "bytes": 1619
       }
     ],
     "buildFiles": [
@@ -230,13 +286,13 @@
       },
       {
         "path": "platform/kit-client/package.json",
-        "sha256": "55563854bea0137bdd9beb798720310e8ab134eed9b2764dcb724ab7251d163d",
-        "bytes": 730
+        "sha256": "6080a75498cc3f7eae48ebdfd8ce4c5984d24ab467ed5897eb60db353535bc5e",
+        "bytes": 808
       },
       {
         "path": "platform/kit-client/package-lock.json",
-        "sha256": "4ee5f962a4ed62d60ba4a30fb275d51ec58022a14361c594fdc24ddbc16db9c1",
-        "bytes": 121255
+        "sha256": "2837003d19d97632922b9729ecd43126bfc8daf0a587462c109c19dbc2e63709",
+        "bytes": 144434
       },
       {
         "path": "platform/kit-client/tsconfig.json",
@@ -245,8 +301,8 @@
       },
       {
         "path": "platform/kit-client/src/context/plugin.mts",
-        "sha256": "33d2b967cbdc9d6c9251a94b07b8768a7f7f035c8471a3bddca1b2ce73d7466e",
-        "bytes": 14195
+        "sha256": "3bb5dd985c258a99bf55a003c69b13a97e62b63571836145ae7bd97dde68b9de",
+        "bytes": 15054
       },
       {
         "path": "platform/kit-client/src/context/package-output.py",
@@ -255,18 +311,18 @@
       },
       {
         "path": "platform/kit-client/src/context/icon.png",
-        "sha256": "3a6d51703daab2cab57c9ac410e5151664c3e9e0fd85c4ef8886241a8a464288",
-        "bytes": 40683
+        "sha256": "39a4396e3747b6db1649a94ef695bf8eef8d071ed76b34f7f667197e9660bfd0",
+        "bytes": 5558
       },
       {
         "path": "platform/kit-client/scripts/package-native-plugin.mjs",
-        "sha256": "19637541bc37d8ea556976b76d57d00b9810b5c8d616567eb4339de7aa58642a",
-        "bytes": 22532
+        "sha256": "679eaddbd34064baa4a0af07cd89370ccf0b4bb5862138690ddee7c3e0474162",
+        "bytes": 23962
       },
       {
         "path": "platform/kit-client/distribution/README.md",
-        "sha256": "3e8c83230e23d2bf50d829667fafd6ffa5ed1636b248e5eb1f30059893ff8231",
-        "bytes": 9696
+        "sha256": "3a63c80b8349796085c806d42e07f5c15fa14b4c38d5d61965327395b78b65aa",
+        "bytes": 10240
       },
       {
         "path": "platform/kit-client/distribution/LICENSE.md",
@@ -275,7 +331,7 @@
       },
       {
         "path": "platform/kit-client/distribution/THIRD_PARTY_NOTICES.md",
-        "sha256": "28e86cdba7ff214aad4b630fa190660b987d360532afbb1126d4b1abf964d87d",
+        "sha256": "7d9c07f1bf7c4fecb37046fddedbad8e577d5850d0cc4215a30d64c85e38f040",
         "bytes": 1791
       }
     ]
@@ -284,14 +340,14 @@
     "provider": "github-actions",
     "repository": "HoppR-tech/grace-platform",
     "ref": "refs/heads/main",
-    "runId": "46004950975",
+    "runId": "50140474175",
     "runAttempt": "1",
-    "runUrl": "https://github.com/HoppR-tech/grace-platform/actions/runs/46004950975/attempts/1"
+    "runUrl": "https://github.com/HoppR-tech/grace-platform/actions/runs/50140474175/attempts/1"
   },
   "builder": {
     "compiler": "go",
-    "version": "1.27.4",
-    "compilerSha256": "de0ae3e082ce7599eae4fb69fa2ef1e43b8f31ffd3fce62cdf81930aa9005050",
+    "version": "1.27.5",
+    "compilerSha256": "309fc42328fbde1e2e57f9f464c0114f7c2a87cd9096c054ea7fb258894168c9",
     "versionTool": "git-cliff 2.13.1",
     "offlineVersionDerivation": true,
     "parameters": {
@@ -344,92 +400,92 @@
     {
       "path": "codex/plugin/bin/grace-context-darwin-arm64",
       "target": "darwin-arm64",
-      "sha256": "388c934d6d2a6d99a68126626c4c4d604586ce23bbc467bc87e1d8d9d7723081",
-      "bytes": 3056354
+      "sha256": "7272a7f4736365ebc8c4fc740dff7635c4c18e13a2a260895cca34b7d373ce7a",
+      "bytes": 3291650
     },
     {
       "path": "codex/plugin/bin/grace-context-darwin-x64",
       "target": "darwin-x64",
-      "sha256": "7efe630656f1c59efb7b324214b3ea0f6ce1eab18248126aa8589c5418b36862",
-      "bytes": 3216896
+      "sha256": "acf334f329cad9d2fa7b513d98611e8396b050d28c279f79eda5797106ba6520",
+      "bytes": 3495408
     },
     {
       "path": "codex/plugin/bin/grace-context-linux-x64",
       "target": "linux-x64",
-      "sha256": "96391c8a15bb25db2efdbe07253f6c635986fc235b1ece3892cdde7c1d9e8903",
-      "bytes": 3231868
+      "sha256": "66798721b1e0e522dcdea313e90c2f2ae71d01b17a72d3c1837c2594184ead92",
+      "bytes": 3502204
     },
     {
       "path": "codex/plugin/bin/grace-context-linux-arm64",
       "target": "linux-arm64",
-      "sha256": "256a58999a6141bde077193b09db0d8839b2bd7d4d2caa1c210ef90b34a141a3",
-      "bytes": 3080316
+      "sha256": "3d4eebd7a7296ad5b15e30da4860e190fbc3b7e6b3672fa9bd430bfe3dca06b0",
+      "bytes": 3407996
     },
     {
       "path": "codex/plugin/bin/grace-context.exe",
       "target": "win32-x64",
-      "sha256": "226c2397db84e66ce7386577cc254c83e56b390c5652d8b2ca8d82042c8ac7ea",
-      "bytes": 3350528
+      "sha256": "dfcb33c43aae3cda286d9d43cd6bf314bad1883cd6266deaa5c049a7f5baa80f",
+      "bytes": 3664896
     },
     {
       "path": "claude/plugin/bin/grace-context-darwin-arm64",
       "target": "darwin-arm64",
-      "sha256": "388c934d6d2a6d99a68126626c4c4d604586ce23bbc467bc87e1d8d9d7723081",
-      "bytes": 3056354
+      "sha256": "7272a7f4736365ebc8c4fc740dff7635c4c18e13a2a260895cca34b7d373ce7a",
+      "bytes": 3291650
     },
     {
       "path": "claude/plugin/bin/grace-context-darwin-x64",
       "target": "darwin-x64",
-      "sha256": "7efe630656f1c59efb7b324214b3ea0f6ce1eab18248126aa8589c5418b36862",
-      "bytes": 3216896
+      "sha256": "acf334f329cad9d2fa7b513d98611e8396b050d28c279f79eda5797106ba6520",
+      "bytes": 3495408
     },
     {
       "path": "claude/plugin/bin/grace-context-linux-x64",
       "target": "linux-x64",
-      "sha256": "96391c8a15bb25db2efdbe07253f6c635986fc235b1ece3892cdde7c1d9e8903",
-      "bytes": 3231868
+      "sha256": "66798721b1e0e522dcdea313e90c2f2ae71d01b17a72d3c1837c2594184ead92",
+      "bytes": 3502204
     },
     {
       "path": "claude/plugin/bin/grace-context-linux-arm64",
       "target": "linux-arm64",
-      "sha256": "256a58999a6141bde077193b09db0d8839b2bd7d4d2caa1c210ef90b34a141a3",
-      "bytes": 3080316
+      "sha256": "3d4eebd7a7296ad5b15e30da4860e190fbc3b7e6b3672fa9bd430bfe3dca06b0",
+      "bytes": 3407996
     },
     {
       "path": "claude/plugin/bin/grace-context.exe",
       "target": "win32-x64",
-      "sha256": "226c2397db84e66ce7386577cc254c83e56b390c5652d8b2ca8d82042c8ac7ea",
-      "bytes": 3350528
+      "sha256": "dfcb33c43aae3cda286d9d43cd6bf314bad1883cd6266deaa5c049a7f5baa80f",
+      "bytes": 3664896
     },
     {
       "path": "copilot/plugin/bin/grace-context-darwin-arm64",
       "target": "darwin-arm64",
-      "sha256": "388c934d6d2a6d99a68126626c4c4d604586ce23bbc467bc87e1d8d9d7723081",
-      "bytes": 3056354
+      "sha256": "7272a7f4736365ebc8c4fc740dff7635c4c18e13a2a260895cca34b7d373ce7a",
+      "bytes": 3291650
     },
     {
       "path": "copilot/plugin/bin/grace-context-darwin-x64",
       "target": "darwin-x64",
-      "sha256": "7efe630656f1c59efb7b324214b3ea0f6ce1eab18248126aa8589c5418b36862",
-      "bytes": 3216896
+      "sha256": "acf334f329cad9d2fa7b513d98611e8396b050d28c279f79eda5797106ba6520",
+      "bytes": 3495408
     },
     {
       "path": "copilot/plugin/bin/grace-context-linux-x64",
       "target": "linux-x64",
-      "sha256": "96391c8a15bb25db2efdbe07253f6c635986fc235b1ece3892cdde7c1d9e8903",
-      "bytes": 3231868
+      "sha256": "66798721b1e0e522dcdea313e90c2f2ae71d01b17a72d3c1837c2594184ead92",
+      "bytes": 3502204
     },
     {
       "path": "copilot/plugin/bin/grace-context-linux-arm64",
       "target": "linux-arm64",
-      "sha256": "256a58999a6141bde077193b09db0d8839b2bd7d4d2caa1c210ef90b34a141a3",
-      "bytes": 3080316
+      "sha256": "3d4eebd7a7296ad5b15e30da4860e190fbc3b7e6b3672fa9bd430bfe3dca06b0",
+      "bytes": 3407996
     },
     {
       "path": "copilot/plugin/bin/grace-context.exe",
       "target": "win32-x64",
-      "sha256": "226c2397db84e66ce7386577cc254c83e56b390c5652d8b2ca8d82042c8ac7ea",
-      "bytes": 3350528
+      "sha256": "dfcb33c43aae3cda286d9d43cd6bf314bad1883cd6266deaa5c049a7f5baa80f",
+      "bytes": 3664896
     }
   ],
   "signature": {

@@ -34,11 +34,44 @@
         ]
       },
       {
+        "matcher": "^mcp__plugin_hoppr-grace_grace__grace_record_validation$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PLUGIN_ROOT/bin/grace-context\" claude RecordValidation",
+            "timeout": 10
+          }
+        ]
+      },
+      {
         "matcher": ".*",
         "hooks": [
           {
             "type": "command",
             "command": "\"$CLAUDE_PLUGIN_ROOT/bin/grace-context\" claude ReviewerGuard",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^SubagentHandback$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PLUGIN_ROOT/bin/grace-context\" claude ReviewerResponse",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PLUGIN_ROOT/bin/grace-context\" claude ReviewerResponse",
             "timeout": 10
           }
         ]
